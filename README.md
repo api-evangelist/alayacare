@@ -77,10 +77,10 @@ Everything profiled for AlayaCare is published on APIs.io rather than in this re
 - [AlayaCare Employee API](https://apis.io/apis/alayacare/alayacare-employee-api/) — REST API for managing employee records including staff information, designations, departments, and employee-level attributes. Enables HR and workforce…
 - [AlayaCare Scheduler API](https://apis.io/apis/alayacare/alayacare-scheduler-api/) — REST API for accessing and managing visit scheduling data, including visit details, facility information, and service delivery records. Supports filtering…
 - [AlayaCare Clinical API](https://apis.io/apis/alayacare/alayacare-clinical-api/) — REST API for accessing clinical documentation including progress notes, medications, vital signs, and clinical observations recorded during care visits.…
-- [AlayaCare Tasks API](https://apis.io/apis/alayacare/alayacare-tasks-api/) — REST API (v1 and v2) for managing care tasks assigned to clients and employees within AlayaCare. Supports creating, retrieving, and updating task records.…
-- [AlayaCare Forms API](https://apis.io/apis/alayacare/alayacare-forms-api/) — REST API for accessing digital form submissions captured during care delivery, including assessment forms, intake forms, and clinical documentation forms.…
+- [AlayaCare Tasks API](https://apis.io/apis/alayacare/alayacare-tasks-api-2/) — REST API (v1 and v2) for managing care tasks assigned to clients and employees within AlayaCare. Supports creating, retrieving, and updating task records.…
+- [AlayaCare Forms API](https://apis.io/apis/alayacare/alayacare-forms-api-2/) — REST API for accessing digital form submissions captured during care delivery, including assessment forms, intake forms, and clinical documentation forms.…
 - [AlayaCare Accounting API](https://apis.io/apis/alayacare/alayacare-accounting-api/) — REST API for financial operations within AlayaCare, including billing records, invoices, and accounting data. Supports integration with payroll systems,…
-- [AlayaCare Medication API](https://apis.io/apis/alayacare/alayacare-medication-api/) — REST API for managing medication records associated with client care plans in AlayaCare. Supports retrieval of medication lists, dosage information, and…
+- [AlayaCare Medication API](https://apis.io/apis/alayacare/alayacare-medication-api-2/) — REST API for managing medication records associated with client care plans in AlayaCare. Supports retrieval of medication lists, dosage information, and…
 - [AlayaMarket Marketplace API](https://apis.io/apis/alayacare/alayamarket-marketplace-api/) — REST API for the AlayaMarket staffing marketplace enabling supply and demand organizations to exchange shift offers and staffing requests. Demand…
 - [AlayaCare Residential (Resi) API](https://apis.io/apis/alayacare/alayacare-residential-resi-api/) — REST API for AlayaCare's residential aged care product, supporting client extensions, resident management, and care documentation specific to residential…
 - [AlayaCare Accounts API](https://apis.io/apis/alayacare/alayacare-accounts-api/) — The Accounts API from AlayaCare — 2 operation(s) for accounts.
@@ -93,7 +93,6 @@ Everything profiled for AlayaCare is published on APIs.io rather than in this re
 - [AlayaCare Bill Codes API](https://apis.io/apis/alayacare/alayacare-bill-codes-api/) — The Bill Codes API from AlayaCare — 4 operation(s) for bill codes.
 - [AlayaCare Billing Cycles API](https://apis.io/apis/alayacare/alayacare-billing-cycles-api/) — The Billing Cycles API from AlayaCare — 5 operation(s) for billing cycles.
 - [AlayaCare Billing Periods API](https://apis.io/apis/alayacare/alayacare-billing-periods-api/) — The Billing Periods API from AlayaCare — 4 operation(s) for billing periods.
-- [AlayaCare Branches API](https://apis.io/apis/alayacare/alayacare-branches-api/) — Branch related endpoints.
 - [AlayaCare Bulk Actions API](https://apis.io/apis/alayacare/alayacare-bulk-actions-api/) — The Bulk Actions API from AlayaCare — 2 operation(s) for bulk actions.
 - [AlayaCare Care plan API](https://apis.io/apis/alayacare/alayacare-care-plan-api/) — The Care plan API from AlayaCare — 10 operation(s) for care plan.
 - [AlayaCare Care Plan Interventions API](https://apis.io/apis/alayacare/alayacare-care-plan-interventions-api/) — The Care Plan Interventions API from AlayaCare — 2 operation(s) for care plan interventions.
@@ -125,21 +124,17 @@ Everything profiled for AlayaCare is published on APIs.io rather than in this re
 - [AlayaCare form submission outbox API](https://apis.io/apis/alayacare/alayacare-form-submission-outbox-api/) — The form submission outbox API from AlayaCare — 2 operation(s) for form submission outbox.
 - [AlayaCare Form Submissions API](https://apis.io/apis/alayacare/alayacare-form-submissions-api/) — The Form Submissions API from AlayaCare — 4 operation(s) for form submissions.
 - [AlayaCare form template inbox API](https://apis.io/apis/alayacare/alayacare-form-template-inbox-api/) — The form template inbox API from AlayaCare — 1 operation(s) for form template inbox.
-- [AlayaCare Forms API](https://apis.io/apis/alayacare/alayacare-forms-api/) — The Forms API from AlayaCare — 1 operation(s) for forms.
 - [AlayaCare Funders API](https://apis.io/apis/alayacare/alayacare-funders-api/) — The Funders API from AlayaCare — 2 operation(s) for funders.
 - [AlayaCare Goals API](https://apis.io/apis/alayacare/alayacare-goals-api/) — The Goals API from AlayaCare — 5 operation(s) for goals.
-- [AlayaCare Groups API](https://apis.io/apis/alayacare/alayacare-groups-api/) — Client group related endpoints.
 - [AlayaCare Interventions API](https://apis.io/apis/alayacare/alayacare-interventions-api/) — The Interventions API from AlayaCare — 5 operation(s) for interventions.
 - [AlayaCare Invoice Items API](https://apis.io/apis/alayacare/alayacare-invoice-items-api/) — The Invoice Items API from AlayaCare — 2 operation(s) for invoice items.
 - [AlayaCare Invoices API](https://apis.io/apis/alayacare/alayacare-invoices-api/) — The Invoices API from AlayaCare — 5 operation(s) for invoices.
 - [AlayaCare Latest Vitals API](https://apis.io/apis/alayacare/alayacare-latest-vitals-api/) — The Latest Vitals API from AlayaCare — 2 operation(s) for latest vitals.
 - [AlayaCare Medication Administration API](https://apis.io/apis/alayacare/alayacare-medication-administration-api/) — The Medication Administration API from AlayaCare — 2 operation(s) for medication administration.
-- [AlayaCare Medication API](https://apis.io/apis/alayacare/alayacare-medication-api/) — The Medication API from AlayaCare — 5 operation(s) for medication.
 - [AlayaCare Medication settings API](https://apis.io/apis/alayacare/alayacare-medication-settings-api/) — The Medication settings API from AlayaCare — 3 operation(s) for medication settings.
 - [AlayaCare message inbox API](https://apis.io/apis/alayacare/alayacare-message-inbox-api/) — The message inbox API from AlayaCare — 4 operation(s) for message inbox.
 - [AlayaCare message outbox API](https://apis.io/apis/alayacare/alayacare-message-outbox-api/) — The message outbox API from AlayaCare — 4 operation(s) for message outbox.
 - [AlayaCare message sys_admin API](https://apis.io/apis/alayacare/alayacare-message-sys-admin-api/) — The message sys_admin API from AlayaCare — 2 operation(s) for message sys_admin.
-- [AlayaCare Note Types API](https://apis.io/apis/alayacare/alayacare-note-types-api/) — The Note Types API from AlayaCare — 1 operation(s) for note types.
 - [AlayaCare offer inbox API](https://apis.io/apis/alayacare/alayacare-offer-inbox-api/) — The offer inbox API from AlayaCare — 4 operation(s) for offer inbox.
 - [AlayaCare offer outbox API](https://apis.io/apis/alayacare/alayacare-offer-outbox-api/) — The offer outbox API from AlayaCare — 5 operation(s) for offer outbox.
 - [AlayaCare offer outbox bundle API](https://apis.io/apis/alayacare/alayacare-offer-outbox-bundle-api/) — The offer outbox bundle API from AlayaCare — 2 operation(s) for offer outbox bundle.
@@ -149,7 +144,6 @@ Everything profiled for AlayaCare is published on APIs.io rather than in this re
 - [AlayaCare organization settings sys_admin API](https://apis.io/apis/alayacare/alayacare-organization-settings-sys-admin-api/) — The organization settings sys_admin API from AlayaCare — 1 operation(s) for organization settings sys_admin.
 - [AlayaCare Premium Bill Codes API](https://apis.io/apis/alayacare/alayacare-premium-bill-codes-api/) — The Premium Bill Codes API from AlayaCare — 1 operation(s) for premium bill codes.
 - [AlayaCare Premiums API](https://apis.io/apis/alayacare/alayacare-premiums-api/) — The Premiums API from AlayaCare — 2 operation(s) for premiums.
-- [AlayaCare Profile API](https://apis.io/apis/alayacare/alayacare-profile-api/) — Profile attribute related endpoints.
 - [AlayaCare Progress Notes API](https://apis.io/apis/alayacare/alayacare-progress-notes-api/) — The Progress Notes API from AlayaCare — 3 operation(s) for progress notes.
 - [AlayaCare referral inbox API](https://apis.io/apis/alayacare/alayacare-referral-inbox-api/) — The referral inbox API from AlayaCare — 5 operation(s) for referral inbox.
 - [AlayaCare referral outbox API](https://apis.io/apis/alayacare/alayacare-referral-outbox-api/) — The referral outbox API from AlayaCare — 4 operation(s) for referral outbox.
@@ -158,7 +152,6 @@ Everything profiled for AlayaCare is published on APIs.io rather than in this re
 - [AlayaCare sequence inbox API](https://apis.io/apis/alayacare/alayacare-sequence-inbox-api/) — The sequence inbox API from AlayaCare — 1 operation(s) for sequence inbox.
 - [AlayaCare sequence outbox API](https://apis.io/apis/alayacare/alayacare-sequence-outbox-api/) — The sequence outbox API from AlayaCare — 1 operation(s) for sequence outbox.
 - [AlayaCare sequence sys_admin API](https://apis.io/apis/alayacare/alayacare-sequence-sys-admin-api/) — The sequence sys_admin API from AlayaCare — 1 operation(s) for sequence sys_admin.
-- [AlayaCare Service Codes API](https://apis.io/apis/alayacare/alayacare-service-codes-api/) — The Service Codes API from AlayaCare — 2 operation(s) for service codes.
 - [AlayaCare Service Forms API](https://apis.io/apis/alayacare/alayacare-service-forms-api/) — The Service Forms API from AlayaCare — 1 operation(s) for service forms.
 - [AlayaCare Service Status API](https://apis.io/apis/alayacare/alayacare-service-status-api/) — Service status related endpoints.
 - [AlayaCare Service Tags API](https://apis.io/apis/alayacare/alayacare-service-tags-api/) — The Service Tags API from AlayaCare — 1 operation(s) for service tags.
@@ -182,11 +175,18 @@ Everything profiled for AlayaCare is published on APIs.io rather than in this re
 - [AlayaCare visit sys_admin API](https://apis.io/apis/alayacare/alayacare-visit-sys-admin-api/) — The visit sys_admin API from AlayaCare — 2 operation(s) for visit sys_admin.
 - [AlayaCare Visit tags API](https://apis.io/apis/alayacare/alayacare-visit-tags-api/) — The Visit tags API from AlayaCare — 5 operation(s) for visit tags.
 - [AlayaCare Visit Verification API](https://apis.io/apis/alayacare/alayacare-visit-verification-api/) — The Visit Verification API from AlayaCare — 1 operation(s) for visit verification.
-- [AlayaCare Visits API](https://apis.io/apis/alayacare/alayacare-visits-api/) — The Visits API from AlayaCare — 8 operation(s) for visits.
 - [AlayaCare Vital Metadata API](https://apis.io/apis/alayacare/alayacare-vital-metadata-api/) — The Vital Metadata API from AlayaCare — 2 operation(s) for vital metadata.
 - [AlayaCare Vitals API](https://apis.io/apis/alayacare/alayacare-vitals-api/) — The Vitals API from AlayaCare — 3 operation(s) for vitals.
 - [AlayaCare work session inbox API](https://apis.io/apis/alayacare/alayacare-work-session-inbox-api/) — The work session inbox API from AlayaCare — 2 operation(s) for work session inbox.
 - [AlayaCare work session outbox API](https://apis.io/apis/alayacare/alayacare-work-session-outbox-api/) — The work session outbox API from AlayaCare — 1 operation(s) for work session outbox.
+- [AlayaCare Branches API](https://apis.io/apis/alayacare/alayacare-branches-api/) — Branch related endpoints.
+- [AlayaCare Forms API](https://apis.io/apis/alayacare/alayacare-forms-api/) — The Forms API from AlayaCare — 1 operation(s) for forms.
+- [AlayaCare Groups API](https://apis.io/apis/alayacare/alayacare-groups-api/) — Client group related endpoints.
+- [AlayaCare Medication API](https://apis.io/apis/alayacare/alayacare-medication-api/) — The Medication API from AlayaCare — 5 operation(s) for medication.
+- [AlayaCare Note Types API](https://apis.io/apis/alayacare/alayacare-note-types-api/) — The Note Types API from AlayaCare — 1 operation(s) for note types.
+- [AlayaCare Profile API](https://apis.io/apis/alayacare/alayacare-profile-api/) — Profile attribute related endpoints.
+- [AlayaCare Service Codes API](https://apis.io/apis/alayacare/alayacare-service-codes-api/) — The Service Codes API from AlayaCare — 2 operation(s) for service codes.
+- [AlayaCare Visits API](https://apis.io/apis/alayacare/alayacare-visits-api/) — The Visits API from AlayaCare — 8 operation(s) for visits.
 
 ### Published properties
 
@@ -196,23 +196,38 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Alayacare Agentic Access](https://apis.io/agentic-access/alayacare/alayacare-agentic-access/)
+- [AlayaCare Agentic Access](https://apis.io/agentic-access/alayacare/alayacare-agentic-access/)
 
-#### JSON Schema (11)
+#### JSON Schema (128)
 
 The data models the API reads and writes.
 
+- [Account](https://apis.io/schemas/alayacare/alayacare-account/)
+- [AccountList](https://apis.io/schemas/alayacare/alayacare-account-list/)
 - [AlayaCare Accounting API Schemas](https://apis.io/schemas/alayacare/alayacare-accounting/)
-- [AlayaCare Careplan API Schemas](https://apis.io/schemas/alayacare/alayacare-careplan/)
-- [AlayaCare Client API Schemas](https://apis.io/schemas/alayacare/alayacare-client/)
-- [AlayaCare Clinical API Schemas](https://apis.io/schemas/alayacare/alayacare-clinical/)
-- [AlayaCare Employee API Schemas](https://apis.io/schemas/alayacare/alayacare-employee/)
-- [AlayaCare Market API Schemas](https://apis.io/schemas/alayacare/alayacare-market/)
-- [AlayaCare Medication API Schemas](https://apis.io/schemas/alayacare/alayacare-medication/)
-- [AlayaCare Scheduler API Schemas](https://apis.io/schemas/alayacare/alayacare-scheduler/)
-- [AlayaCare Services API Schemas](https://apis.io/schemas/alayacare/alayacare-services/)
-- [AlayaCare Tasks API Schemas](https://apis.io/schemas/alayacare/alayacare-tasks/)
-- [AlayaCare Tasks-V2 API Schemas](https://apis.io/schemas/alayacare/alayacare-tasks-v2/)
+- [ActivityCodeList](https://apis.io/schemas/alayacare/alayacare-activity-code-list/)
+- [AttachmentAction](https://apis.io/schemas/alayacare/alayacare-attachment-action/)
+- [BillCodeCollectionQuerySchema](https://apis.io/schemas/alayacare/alayacare-bill-code-collection-query-schema/)
+- [BillCodeCreateSchema](https://apis.io/schemas/alayacare/alayacare-bill-code-create-schema/)
+- [BillCodeRateCreateSchema](https://apis.io/schemas/alayacare/alayacare-bill-code-rate-create-schema/)
+- [BillCodeRateQuerySchema](https://apis.io/schemas/alayacare/alayacare-bill-code-rate-query-schema/)
+- [BillCodeRateRRuleCreateSchema](https://apis.io/schemas/alayacare/alayacare-bill-code-rate-rrule-create-schema/)
+- [BillCodeRateRRuleQuerySchema](https://apis.io/schemas/alayacare/alayacare-bill-code-rate-rrule-query-schema/)
+- [BillCodeRateRRuleUpdateSchema](https://apis.io/schemas/alayacare/alayacare-bill-code-rate-rrule-update-schema/)
+- [BillCodeRateUpdateSchema](https://apis.io/schemas/alayacare/alayacare-bill-code-rate-update-schema/)
+- [BillCodeScalarQuerySchema](https://apis.io/schemas/alayacare/alayacare-bill-code-scalar-query-schema/)
+- [BillCodeUpdateSchema](https://apis.io/schemas/alayacare/alayacare-bill-code-update-schema/)
+- [BillingCycle](https://apis.io/schemas/alayacare/alayacare-billing-cycle/)
+- [BillingCycleCollection](https://apis.io/schemas/alayacare/alayacare-billing-cycle-collection/)
+- [BlockedEmployeeList](https://apis.io/schemas/alayacare/alayacare-blocked-employee-list/)
+- [BranchList](https://apis.io/schemas/alayacare/alayacare-branch-list/)
+- [BulkDeleteActionRequest](https://apis.io/schemas/alayacare/alayacare-bulk-delete-action-request/)
+- [BulkUpdateActionRequest](https://apis.io/schemas/alayacare/alayacare-bulk-update-action-request/)
+- [BulkUpdateActionResponse](https://apis.io/schemas/alayacare/alayacare-bulk-update-action-response/)
+- [BulkUpdatePatchActionRequest](https://apis.io/schemas/alayacare/alayacare-bulk-update-patch-action-request/)
+- [BulkUpdateStatusActionRequest](https://apis.io/schemas/alayacare/alayacare-bulk-update-status-action-request/)
+- [CarePlanCreate](https://apis.io/schemas/alayacare/alayacare-care-plan-create/)
+- …and 103 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -224,8 +239,8 @@ Linked-data contexts for the provider's vocabulary.
 
 Example requests and responses.
 
-- [Alayacare Medication Examples](https://apis.io/examples/alayacare/alayacare-medication-examples/)
-- [Alayacare Services Examples](https://apis.io/examples/alayacare/alayacare-services-examples/)
+- [AlayaCare Medication Examples](https://apis.io/examples/alayacare/alayacare-medication-examples/)
+- [AlayaCare Services Examples](https://apis.io/examples/alayacare/alayacare-services-examples/)
 
 #### Collections (104)
 
@@ -258,36 +273,56 @@ Postman and Open Collection request collections.
 - [AlayaCare Accounting Accounts Designations API](https://apis.io/collections/alayacare/open-alayacare-designations-api/)
 - …and 79 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (14)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [AlayaCare Branches Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-branches-api-certification-overlay/)
+- [AlayaCare Clients Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-clients-api-certification-overlay/)
+- [AlayaCare Configured Vitals Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-configured-vitals-api-certification-overlay/)
+- [AlayaCare Departments Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-departments-api-certification-overlay/)
+- [AlayaCare Designations Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-designations-api-certification-overlay/)
+- [AlayaCare Employees Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-employees-api-certification-overlay/)
+- [AlayaCare Employment Types Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-employment-types-api-certification-overlay/)
+- [AlayaCare Facilities Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-facilities-api-certification-overlay/)
+- [AlayaCare Goals Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-goals-api-certification-overlay/)
+- [AlayaCare Groups Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-groups-api-certification-overlay/)
+- [AlayaCare Interventions Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-interventions-api-certification-overlay/)
+- [AlayaCare Medication Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-medication-api-certification-overlay/)
+- [AlayaCare Note Types Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-note-types-api-certification-overlay/)
+- [AlayaCare Profile Api Certification Overlay](https://apis.io/overlays/alayacare/alayacare-profile-api-certification-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [AlayaCare — jsonschema rules](https://apis.io/rules/alayacare/alayacare-jsonschema-spectral-rules/)
+- [AlayaCare API Rules](https://apis.io/rules/alayacare/alayacare-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Alayacare Authentication](https://apis.io/security/alayacare/alayacare-authentication/)
-- [Alayacare Domain Security](https://apis.io/security/alayacare/alayacare-domain-security/)
+- [AlayaCare Authentication](https://apis.io/security/alayacare/alayacare-authentication/)
+- [AlayaCare Domain Security](https://apis.io/security/alayacare/alayacare-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Alayacare Plans Pricing](https://apis.io/plans/alayacare/alayacare-plans-pricing/)
+- [AlayaCare Plans Pricing](https://apis.io/plans/alayacare/alayacare-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Alayacare Rate Limits](https://apis.io/rate-limits/alayacare/alayacare-rate-limits/)
+- [AlayaCare Rate Limits](https://apis.io/rate-limits/alayacare/alayacare-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Alayacare Finops](https://apis.io/finops/alayacare/alayacare-finops/)
+- [AlayaCare Finops](https://apis.io/finops/alayacare/alayacare-finops/)
 
 ## Where to find this API
 
@@ -295,11 +330,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://alayacare.com/)
 - [Documentation](https://alayacare.github.io/external-integration-docs/)
+- [Getting started](https://developer.alayacare.com/docs/getting-started)
+- [API reference](https://developer.alayacare.com/reference)
+- [Changelog](https://alayacare.com/platform/overview/whats-new/)
 - [Blog](https://alayacare.com/blog/)
+- [Terms of service](https://alayacare.com/terms-and-conditions-2/)
+- [Privacy policy](https://alayacare.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 33.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.7** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -310,7 +350,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 23.8 |
 | Access clarity | 7.9 |
 
-**Agent readiness 27.9** — agent-aware
+**Agent readiness 28.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -333,6 +373,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
 
 **Regulatory alignment 13.3** — Health
 
