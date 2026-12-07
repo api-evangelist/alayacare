@@ -180,13 +180,13 @@ Everything profiled for AlayaCare is published on APIs.io rather than in this re
 - [AlayaCare work session inbox API](https://apis.io/apis/alayacare/alayacare-work-session-inbox-api/) — The work session inbox API from AlayaCare — 2 operation(s) for work session inbox.
 - [AlayaCare work session outbox API](https://apis.io/apis/alayacare/alayacare-work-session-outbox-api/) — The work session outbox API from AlayaCare — 1 operation(s) for work session outbox.
 - [AlayaCare Branches API](https://apis.io/apis/alayacare/alayacare-branches-api/) — Branch related endpoints.
-- [AlayaCare Forms API](https://apis.io/apis/alayacare/alayacare-forms-api/) — The Forms API from AlayaCare — 1 operation(s) for forms.
+- [AlayaCare Forms API](https://apis.io/apis/alayacare/alayacare-forms-api/) — The Forms API from AlayaCare, for forms.
 - [AlayaCare Groups API](https://apis.io/apis/alayacare/alayacare-groups-api/) — Client group related endpoints.
-- [AlayaCare Medication API](https://apis.io/apis/alayacare/alayacare-medication-api/) — The Medication API from AlayaCare — 5 operation(s) for medication.
-- [AlayaCare Note Types API](https://apis.io/apis/alayacare/alayacare-note-types-api/) — The Note Types API from AlayaCare — 1 operation(s) for note types.
+- [AlayaCare Medication API](https://apis.io/apis/alayacare/alayacare-medication-api/) — The Medication API from AlayaCare, for medication.
+- [AlayaCare Note Types API](https://apis.io/apis/alayacare/alayacare-note-types-api/) — The Note Types API from AlayaCare, for note types.
 - [AlayaCare Profile API](https://apis.io/apis/alayacare/alayacare-profile-api/) — Profile attribute related endpoints.
-- [AlayaCare Service Codes API](https://apis.io/apis/alayacare/alayacare-service-codes-api/) — The Service Codes API from AlayaCare — 2 operation(s) for service codes.
-- [AlayaCare Visits API](https://apis.io/apis/alayacare/alayacare-visits-api/) — The Visits API from AlayaCare — 8 operation(s) for visits.
+- [AlayaCare Service Codes API](https://apis.io/apis/alayacare/alayacare-service-codes-api/) — The Service Codes API from AlayaCare, for service codes.
+- [AlayaCare Visits API](https://apis.io/apis/alayacare/alayacare-visits-api/) — The Visits API from AlayaCare, for visits.
 
 ### Published properties
 
@@ -198,7 +198,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [AlayaCare Agentic Access](https://apis.io/agentic-access/alayacare/alayacare-agentic-access/)
 
-#### JSON Schema (128)
+#### JSON Schema (241)
 
 The data models the API reads and writes.
 
@@ -216,6 +216,7 @@ The data models the API reads and writes.
 - [BillCodeRateRRuleUpdateSchema](https://apis.io/schemas/alayacare/alayacare-bill-code-rate-rrule-update-schema/)
 - [BillCodeRateUpdateSchema](https://apis.io/schemas/alayacare/alayacare-bill-code-rate-update-schema/)
 - [BillCodeScalarQuerySchema](https://apis.io/schemas/alayacare/alayacare-bill-code-scalar-query-schema/)
+- [BillCodeStub](https://apis.io/schemas/alayacare/alayacare-bill-code-stub/)
 - [BillCodeUpdateSchema](https://apis.io/schemas/alayacare/alayacare-bill-code-update-schema/)
 - [BillingCycle](https://apis.io/schemas/alayacare/alayacare-billing-cycle/)
 - [BillingCycleCollection](https://apis.io/schemas/alayacare/alayacare-billing-cycle-collection/)
@@ -226,8 +227,7 @@ The data models the API reads and writes.
 - [BulkUpdateActionResponse](https://apis.io/schemas/alayacare/alayacare-bulk-update-action-response/)
 - [BulkUpdatePatchActionRequest](https://apis.io/schemas/alayacare/alayacare-bulk-update-patch-action-request/)
 - [BulkUpdateStatusActionRequest](https://apis.io/schemas/alayacare/alayacare-bulk-update-status-action-request/)
-- [CarePlanCreate](https://apis.io/schemas/alayacare/alayacare-care-plan-create/)
-- …and 103 more published on APIs.io
+- …and 216 more published on APIs.io
 
 #### JSON-LD (1)
 
